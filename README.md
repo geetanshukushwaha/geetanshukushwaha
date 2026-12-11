@@ -18,8 +18,8 @@
 
 ### Connect
 - Open to **Generative AI**, **AI/ML**, and **Python Backend** opportunities.
-- **LinkedIn:** [linkedin.com/in/your-username](https://linkedin.com/in/geetanshukushwaha)
-- **Email:** [your.email@example.com](mailto:geetanshu7611@example.com)
+- **LinkedIn:** [linkedin.com/in/geetanshukushwaha](https://linkedin.com/in/geetanshukushwaha)
+- **Email:** [gettanshu7611@gmail.com](mailto:geetanshu7611@gmail.com)
 <!---
 geetanshukushwaha/geetanshukushwaha is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
